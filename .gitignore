@@ -1,0 +1,18 @@
+# 敏感信息
+.env
+*.env
+settings.json
+settings.local.json
+history.jsonl
+
+# 会话和缓存
+sessions/
+cache/
+backups/
+telemetry/
+projects/
+
+# 临时文件
+plans/
+file-history/
+*.log
